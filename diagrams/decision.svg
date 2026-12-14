@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 254" width="960" height="254" font-family="Segoe UI, Arial, sans-serif">
+<title>Page responses and Reporting window. Complete feed? Yes, Render HTML. No, Discard partials.</title>
+<rect width="960" height="254" rx="12" fill="#f3f7fa"/>
+<g font-size="12" font-weight="700" letter-spacing="1.7" fill="#486075"><text x="38" y="34">INPUTS</text><text x="333" y="34">DECISION</text><text x="666" y="34">NEXT CHECK</text></g>
+<path d="M258 87 H287 V141 H334 M258 193 H287 V141 M586 141 H614 V87 H663 M614 141 V193 H663" stroke="#7591a3" stroke-width="2.3" fill="none"/>
+<path d="M333 141 l-10 -6 v12Z M663 87 l-10 -6 v12Z M663 193 l-10 -6 v12Z" fill="#587386"/>
+<g font-size="13" font-weight="700" fill="#475f70"><text x="623" y="76">YES</text><text x="623" y="181">NO</text></g>
+<rect x="36" y="54" width="222" height="66" rx="8" fill="#fff" stroke="#c2d3de"/>
+<rect x="36" y="160" width="222" height="66" rx="8" fill="#fff" stroke="#c2d3de"/>
+<rect x="334" y="98" width="252" height="86" rx="10" fill="#006a82"/>
+<rect x="664" y="54" width="260" height="66" rx="8" fill="#e0f3ec" stroke="#95caba"/>
+<rect x="664" y="160" width="260" height="66" rx="8" fill="#fff1da" stroke="#e9c79a"/>
+<g text-anchor="middle" font-size="18" font-weight="600" fill="#15344c"><text x="147" y="93">Page responses</text><text x="147" y="199">Reporting window</text>
+<text x="460" y="147" fill="white">Complete feed?</text><text x="794" y="93">Render HTML</text><text x="794" y="199">Discard partials</text></g></svg>

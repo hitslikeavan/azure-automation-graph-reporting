@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Did every page reach the report?</title><style>
+*{box-sizing:border-box}body{margin:0;color:#132f45;background:white;font:18px "Segoe UI",Arial,sans-serif;--accent:#006a82}
+main{max-width:1190px;margin:auto;border:1px solid #ccdae3;border-radius:14px;overflow:hidden}
+header{display:flex;align-items:center;justify-content:space-between;color:#fff;background:#112f43;padding:18px 32px;gap:20px;font-size:16px;font-weight:600;letter-spacing:1.6px;text-transform:uppercase}
+header span{color:#92e7d4;font:600 15px Consolas,monospace;letter-spacing:1px}
+article{padding:24px 32px 22px}
+h1{font-size:34px;margin:0 0 7px;letter-spacing:-.9px;font-weight:670}
+code{color:#456077;font:17px Consolas,monospace}
+.stats{display:flex;margin:22px 0;background:#f0f5f8;padding:15px 0;border-radius:8px}
+.stats div{flex:1;display:flex;gap:12px;align-items:center;border-left:1px solid #cadbe5;padding:0 22px}
+.stats div:first-child{border:0}b{font:700 32px/1 "Segoe UI",sans-serif;color:var(--accent)}.stats span{color:#344f61;font-size:18px}
+table{border-collapse:collapse;width:100%;text-align:left;white-space:nowrap}
+th,td{padding:9px 14px;border-bottom:1px solid #d9e3e9}
+td{font-size:19px}th{text-transform:uppercase;letter-spacing:1px;font-size:14px;color:#47647a}
+.rn{width:5%;font:16px Consolas,monospace;color:#506d7c}
+.focus{background:#e7f5f2;font-weight:600;color:#065849}
+.focus .rn{box-shadow:inset 5px 0 #0f8276;color:#065849}
+footer{display:flex;color:#255261;line-height:1.4;margin:20px 0 0;align-items:flex-start;gap:20px}
+footer strong{color:#076257;font:700 16px/1.65 Consolas,monospace;white-space:nowrap}
+.scroll{overflow:auto}@media(max-width:760px){header,article{padding:14px}.stats div,footer{display:block}.stats div{padding:0 10px}.stats span{display:block;font-size:15px}h1{font-size:26px}}
+</style></head><body><main>
+<header>Lab 04 &nbsp; / &nbsp; Cloud automation<span>Synthetic data &nbsp; • &nbsp; PowerShell output</span></header>
+<article><h1>Did every page reach the report?</h1><code>PS &gt; ./scripts/New-ActivityReport.ps1</code>
+<section class="stats"><div><b>2</b><span>data pages</span></div><div><b>1</b><span>retry</span></div><div><b>3</b><span>team totals</span></div></section><div class="scroll"><table><thead><tr><th>#</th><th>Team</th><th>Inbox</th><th>Sent</th></tr></thead><tbody><tr class=""><td class="rn">01</td><td>Operations</td><td>14</td><td>8</td></tr><tr class=""><td class="rn">02</td><td>Platform</td><td>9</td><td>5</td></tr><tr class="focus"><td class="rn">03</td><td>Service desk</td><td>22</td><td>10</td></tr></tbody></table></div>
+<footer><strong>ROW 03</strong><span>The first page contains 18 inbox items for Service desk. A simulated 429 delays the second page. The remaining four are added once, producing 22.</span></footer></article></main></body></html>

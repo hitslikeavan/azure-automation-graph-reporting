@@ -1,0 +1,5 @@
+[
+  {"Status":200,"Items":[{"Team":"Service desk","Inbox":18,"Sent":7},{"Team":"Platform","Inbox":9,"Sent":5}],"Cursor":"page2"},
+  {"Status":429,"WaitSeconds":1},
+  {"Status":200,"Items":[{"Team":"Service desk","Inbox":4,"Sent":3},{"Team":"Operations","Inbox":14,"Sent":8}],"Cursor":""}
+]

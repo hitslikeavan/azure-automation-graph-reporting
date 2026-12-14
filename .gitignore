@@ -1,0 +1,24 @@
+# Local outputs, package artifacts and private exports
+*-local.*
+*.evtx
+*.etl
+*.log
+*.pfx
+*.cer
+*.key
+*.p12
+*.pem
+*.kdbx
+*.intunewin
+*.exe
+*.msi
+*.zip
+.env*
+*.secrets.*
+local/
+private/
+artifacts/
+TestResults*
+.vscode/
+.DS_Store
+Thumbs.db
