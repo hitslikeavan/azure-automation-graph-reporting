@@ -1,6 +1,14 @@
 name: Test offline examples
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/**'
+      - 'tests/**'
+      - 'examples/**'
+      - 'configurations/**'
+      - '.github/workflows/checks.yml'
   pull_request:
     paths:
       - 'scripts/**'
@@ -15,6 +23,7 @@ jobs:
     runs-on: windows-2022
     timeout-minutes: 10
     strategy:
+      fail-fast: false
       matrix:
         shell: [powershell, pwsh]
     steps:
@@ -22,10 +31,24 @@ jobs:
         with:
           persist-credentials: false
       - name: Parse PowerShell and test the sample contract
-        shell: ${{ matrix.shell }}
+        if: matrix.shell == 'powershell'
+        shell: powershell
         run: ./tests/Verify.ps1
       - name: Analyze scripts when PSScriptAnalyzer is available
-        shell: ${{ matrix.shell }}
+        if: matrix.shell == 'powershell'
+        shell: powershell
+        run: |
+          if (Get-Module -ListAvailable -Name PSScriptAnalyzer) {
+            $findings = @(Invoke-ScriptAnalyzer -Path ./scripts -Recurse -Severity Error)
+            if ($findings.Count) { $findings | Format-Table; throw 'Review analyzer errors.' }
+          } else { Write-Warning 'Analyzer unavailable. Only parser and Pester checks ran.' }
+      - name: Parse PowerShell and test the sample contract
+        if: matrix.shell == 'pwsh'
+        shell: pwsh
+        run: ./tests/Verify.ps1
+      - name: Analyze scripts when PSScriptAnalyzer is available
+        if: matrix.shell == 'pwsh'
+        shell: pwsh
         run: |
           if (Get-Module -ListAvailable -Name PSScriptAnalyzer) {
             $findings = @(Invoke-ScriptAnalyzer -Path ./scripts -Recurse -Severity Error)
